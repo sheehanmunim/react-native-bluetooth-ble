@@ -1,3 +1,9 @@
+## [0.4.4](https://github.com/sheehanmunim/react-native-bluetooth-ble/compare/v0.4.3...v0.4.4) (2026-06-04)
+
+### 🛠️ Other changes
+
+* publish package as react-native-bluetooth-ble
+
 ## [0.4.3](https://github.com/sheehanmunim/react-native-bluetooth-ble/compare/v0.4.2...v0.4.3) (2026-05-22)
 
 ### 🐛 Bug Fixes
