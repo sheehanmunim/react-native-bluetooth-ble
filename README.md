@@ -1,33 +1,33 @@
 <!-- Banner Image -->
 
 <p align="center">
-  <a href="https://github.com/munimtechnologies/munim-bluetooth">
+  <a href="https://github.com/sheehanmunim/react-native-bluetooth-ble">
     <img alt="Munim Technologies Bluetooth" height="128" src="./.github/resources/banner.png?v=3">
-    <h1 align="center">munim-bluetooth</h1>
+    <h1 align="center">react-native-bluetooth-ble</h1>
   </a>
 </p>
 
 <p align="center">
-   <a aria-label="Package version" href="https://www.npmjs.com/package/munim-bluetooth" target="_blank">
-    <img alt="Package version" src="https://img.shields.io/npm/v/munim-bluetooth.svg?style=flat-square&label=Version&labelColor=000000&color=0066CC" />
+   <a aria-label="Package version" href="https://www.npmjs.com/package/react-native-bluetooth-ble" target="_blank">
+    <img alt="Package version" src="https://img.shields.io/npm/v/react-native-bluetooth-ble.svg?style=flat-square&label=Version&labelColor=000000&color=0066CC" />
   </a>
-  <a aria-label="Package is free to use" href="https://github.com/munimtechnologies/munim-bluetooth/blob/main/LICENSE" target="_blank">
+  <a aria-label="Package is free to use" href="https://github.com/sheehanmunim/react-native-bluetooth-ble/blob/main/LICENSE" target="_blank">
     <img alt="License: Apache-2.0" src="https://img.shields.io/badge/License-Apache%202.0-success.svg?style=flat-square&color=33CC12" target="_blank" />
   </a>
-  <a aria-label="package downloads" href="https://www.npmtrends.com/munim-bluetooth" target="_blank">
-    <img alt="Downloads" src="https://img.shields.io/npm/dm/munim-bluetooth.svg?style=flat-square&labelColor=gray&color=33CC12&label=Downloads" />
+  <a aria-label="package downloads" href="https://www.npmtrends.com/react-native-bluetooth-ble" target="_blank">
+    <img alt="Downloads" src="https://img.shields.io/npm/dm/react-native-bluetooth-ble.svg?style=flat-square&labelColor=gray&color=33CC12&label=Downloads" />
   </a>
-  <a aria-label="total package downloads" href="https://www.npmjs.com/package/munim-bluetooth" target="_blank">
-    <img alt="Total Downloads" src="https://img.shields.io/npm/dt/munim-bluetooth.svg?style=flat-square&labelColor=gray&color=0066CC&label=Total%20Downloads" />
+  <a aria-label="total package downloads" href="https://www.npmjs.com/package/react-native-bluetooth-ble" target="_blank">
+    <img alt="Total Downloads" src="https://img.shields.io/npm/dt/react-native-bluetooth-ble.svg?style=flat-square&labelColor=gray&color=0066CC&label=Total%20Downloads" />
   </a>
 </p>
 
 <p align="center">
   <a aria-label="try with expo" href="https://docs.expo.dev/"><b>Works with Expo</b></a>
 &ensp;•&ensp;
-  <a aria-label="documentation" href="https://github.com/munimtechnologies/munim-bluetooth#readme">Read the Documentation</a>
+  <a aria-label="documentation" href="https://github.com/sheehanmunim/react-native-bluetooth-ble#readme">Read the Documentation</a>
 &ensp;•&ensp;
-  <a aria-label="report issues" href="https://github.com/munimtechnologies/munim-bluetooth/issues">Report Issues</a>
+  <a aria-label="report issues" href="https://github.com/sheehanmunim/react-native-bluetooth-ble/issues">Report Issues</a>
 </p>
 
 <h6 align="center">Follow Munim Technologies</h6>
@@ -45,7 +45,7 @@
 
 ## Introduction
 
-**munim-bluetooth** is a comprehensive React Native Bluetooth library for BLE central/peripheral work, Android-only Classic Bluetooth APIs, LE L2CAP channels where the OS exposes them, and Apple Multipeer Connectivity for iOS/iPadOS peer messaging. It lets your React Native app advertise services, scan, connect, read, write, subscribe, exchange nearby peer messages, and check platform capabilities before using optional APIs.
+**react-native-bluetooth-ble** is a comprehensive React Native Bluetooth library for BLE central/peripheral work, Android-only Classic Bluetooth APIs, LE L2CAP channels where the OS exposes them, and Apple Multipeer Connectivity for iOS/iPadOS peer messaging. It lets your React Native app advertise services, scan, connect, read, write, subscribe, exchange nearby peer messages, and check platform capabilities before using optional APIs.
 
 **Fully compatible with Expo!** Works seamlessly with both Expo managed and bare workflows.
 
@@ -70,7 +70,7 @@
 
 ## 📚 Documentation
 
-<p>Learn about building BLE apps <a aria-label="documentation" href="https://github.com/munimtechnologies/munim-bluetooth#readme">in our documentation!</a></p>
+<p>Learn about building BLE apps <a aria-label="documentation" href="https://github.com/sheehanmunim/react-native-bluetooth-ble#readme">in our documentation!</a></p>
 
 - [Getting Started](#-installation)
 - [API Reference](#-api-reference)
@@ -137,15 +137,15 @@ Call `getCapabilities()` at runtime when you need optional behavior. Platform su
 ### React Native CLI
 
 ```bash
-npm install munim-bluetooth react-native-nitro-modules
+npm install react-native-bluetooth-ble react-native-nitro-modules
 # or
-yarn add munim-bluetooth react-native-nitro-modules
+yarn add react-native-bluetooth-ble react-native-nitro-modules
 ```
 
 ### Expo
 
 ```bash
-npx expo install munim-bluetooth react-native-nitro-modules
+npx expo install react-native-bluetooth-ble react-native-nitro-modules
 ```
 
 > **Note**: This library requires Expo SDK 50+ and works with both managed and bare workflows. To support Nitro modules, you need React Native version v0.78.0 or higher.
@@ -193,7 +193,7 @@ With the included Expo config plugin, the default `munim-mesh` Multipeer service
   "expo": {
     "plugins": [
       [
-        "munim-bluetooth",
+        "react-native-bluetooth-ble",
         {
           "multipeerServiceTypes": ["anonmesh", "munim-mesh"],
           "localNetworkUsageDescription": "This app discovers nearby private wallet peers."
@@ -258,7 +258,7 @@ import {
   sendMultipeerMessage,
   startMultipeerSession,
   stopMultipeerSession,
-} from 'munim-bluetooth'
+} from 'react-native-bluetooth-ble'
 
 startMultipeerSession({
   serviceType: 'munim-mesh',
@@ -302,7 +302,7 @@ import {
   setServices,
   startBackgroundSession,
   stopBackgroundSession,
-} from 'munim-bluetooth'
+} from 'react-native-bluetooth-ble'
 
 setServices([
   {
@@ -334,7 +334,7 @@ stopBackgroundSession()
 ### Basic Usage - Peripheral Mode
 
 ```typescript
-import { startAdvertising, stopAdvertising, setServices } from 'munim-bluetooth'
+import { startAdvertising, stopAdvertising, setServices } from 'react-native-bluetooth-ble'
 
 // Start advertising with basic options
 startAdvertising({
@@ -373,7 +373,7 @@ import {
   discoverServices,
   readCharacteristic,
   subscribeToCharacteristic,
-} from 'munim-bluetooth'
+} from 'react-native-bluetooth-ble'
 
 const hasPermission = await requestBluetoothPermission()
 if (!hasPermission) {
@@ -414,7 +414,7 @@ import {
   setServices,
   startAdvertising,
   updateCharacteristicValue,
-} from 'munim-bluetooth'
+} from 'react-native-bluetooth-ble'
 
 const SERVICE_UUID = '71f271d0-8f4c-4c4d-8a2d-6f3a9497b41d'
 const CHARACTERISTIC_UUID = '4ad4a6d2-3f4a-477c-9832-5e0d8f7654d8'
@@ -456,7 +456,7 @@ import {
   updateAdvertisingData,
   getAdvertisingData,
   type AdvertisingDataTypes,
-} from 'munim-bluetooth'
+} from 'react-native-bluetooth-ble'
 
 // Android advertising data configuration. iOS peripheral advertising only
 // broadcasts service UUIDs/local name through public CoreBluetooth APIs.
@@ -913,7 +913,7 @@ interface AdvertisingDataTypes {
 ### Health Device Example
 
 ```typescript
-import { startAdvertising, setServices } from 'munim-bluetooth'
+import { startAdvertising, setServices } from 'react-native-bluetooth-ble'
 
 // Health device advertising. The payload fields inside advertisingData are
 // advertised on Android; iOS uses serviceUUIDs/localName for advertising.
@@ -960,7 +960,7 @@ setServices([
 ### Smart Home Device Example
 
 ```typescript
-import { startAdvertising, updateAdvertisingData } from 'munim-bluetooth'
+import { startAdvertising, updateAdvertisingData } from 'react-native-bluetooth-ble'
 
 // Smart home device. The payload fields inside advertisingData are advertised
 // on Android; for iOS peers, put live state in GATT characteristics.
@@ -997,7 +997,7 @@ import {
   startAdvertising,
   stopAdvertising,
   setServices,
-} from 'munim-bluetooth'
+} from 'react-native-bluetooth-ble'
 
 const MyPeripheral = () => {
   useEffect(() => {
@@ -1062,7 +1062,7 @@ import {
   discoverServices,
   readCharacteristic,
   subscribeToCharacteristic,
-} from 'munim-bluetooth'
+} from 'react-native-bluetooth-ble'
 
 const DeviceScanner = () => {
   const [devices, setDevices] = useState([])

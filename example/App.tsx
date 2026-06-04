@@ -8,13 +8,13 @@ import {
   Text,
   View,
 } from 'react-native';
-import * as MunimBluetooth from 'munim-bluetooth';
+import * as MunimBluetooth from 'react-native-bluetooth-ble';
 import type {
   BLEDevice,
   BluetoothCapabilities,
   GATTService,
   MultipeerPeer,
-} from 'munim-bluetooth';
+} from 'react-native-bluetooth-ble';
 
 const TEST_SERVICE_UUID = '71f271d0-8f4c-4c4d-8a2d-6f3a9497b41d';
 const TEST_CHARACTERISTIC_UUID = '4ad4a6d2-3f4a-477c-9832-5e0d8f7654d8';
@@ -219,7 +219,7 @@ function App(): React.JSX.Element {
         displayName: TEST_LOCAL_NAME,
         discoveryInfo: [
           { key: 'role', value: DEVICE_ROLE },
-          { key: 'transport', value: 'munim-bluetooth' },
+          { key: 'transport', value: 'react-native-bluetooth-ble' },
         ],
         autoInvite: true,
         autoAcceptInvitations: true,

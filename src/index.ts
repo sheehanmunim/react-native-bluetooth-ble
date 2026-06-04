@@ -126,7 +126,7 @@ if (Platform.OS === 'android') {
     eventEmitter = new NativeEventEmitter(nativeEventModule)
   } catch (error) {
     console.error(
-      '[munim-bluetooth] Failed to initialize event emitter:',
+      '[react-native-bluetooth-ble] Failed to initialize event emitter:',
       error
     )
   }
@@ -656,7 +656,7 @@ export function addDeviceFoundListener(
 ): () => void {
   if (!eventEmitter) {
     console.warn(
-      '[munim-bluetooth] Cannot add listener - event emitter not available'
+      '[react-native-bluetooth-ble] Cannot add listener - event emitter not available'
     )
     return () => {}
   }
@@ -678,7 +678,7 @@ export function addEventListener<EventName extends BluetoothEventName>(
 ): () => void {
   if (!eventEmitter) {
     console.warn(
-      '[munim-bluetooth] Cannot add listener - event emitter not available'
+      '[react-native-bluetooth-ble] Cannot add listener - event emitter not available'
     )
     return () => {}
   }

@@ -1,6 +1,6 @@
 # Munim Bluetooth Example
 
-This React Native app is a physical-device smoke tester for `munim-bluetooth`.
+This React Native app is a physical-device smoke tester for `react-native-bluetooth-ble`.
 It exercises the Nitro module as both a BLE peripheral and BLE central, and it
 also exposes the iOS/iPadOS Apple Multipeer test controls.
 

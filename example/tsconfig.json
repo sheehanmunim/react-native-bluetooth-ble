@@ -6,7 +6,7 @@
     "strict": true,
     "baseUrl": ".",
     "paths": {
-      "munim-bluetooth": ["../src"]
+      "react-native-bluetooth-ble": ["../src"]
     }
   }
 }

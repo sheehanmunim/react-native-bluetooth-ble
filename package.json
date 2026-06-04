@@ -1,5 +1,5 @@
 {
-  "name": "munim-bluetooth",
+  "name": "react-native-bluetooth-ble",
   "version": "0.4.3",
   "description": "A comprehensive React Native Bluetooth library for BLE central/peripheral, Android Classic Bluetooth, LE L2CAP, Apple Multipeer Connectivity, and Expo support",
   "main": "./lib/commonjs/index.js",
@@ -61,20 +61,20 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/munimtechnologies/munim-bluetooth.git"
+    "url": "git+https://github.com/sheehanmunim/react-native-bluetooth-ble.git"
   },
   "author": "sheehanmunim <support@munimtech.com> (https://github.com/sheehanmunim)",
   "license": "Apache-2.0",
   "bugs": {
-    "url": "https://github.com/munimtechnologies/munim-bluetooth/issues"
+    "url": "https://github.com/sheehanmunim/react-native-bluetooth-ble/issues"
   },
-  "homepage": "https://github.com/munimtechnologies/munim-bluetooth#readme",
+  "homepage": "https://github.com/sheehanmunim/react-native-bluetooth-ble#readme",
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
   },
   "expo": {
-    "name": "munim-bluetooth",
+    "name": "react-native-bluetooth-ble",
     "platforms": [
       "ios",
       "android"
